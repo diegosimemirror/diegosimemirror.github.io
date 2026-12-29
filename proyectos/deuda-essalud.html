@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>¿Cuánto se le debe a EsSalud? · Diego Sime</title>
+<meta name="description" content="Una herramienta web que muestra, por escenarios, qué debe un empleador que dejó de pagar los aportes a EsSalud cuando su trabajador se enferma.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='7'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../estilos.css">
+</head>
+<body>
+<div class="pagina">
+
+<!-- PROCESO 1: Cabecera. El nombre vuelve a la portada; el menú es igual en todas las páginas. -->
+<header class="cabecera">
+  <a class="cabecera__nombre" href="../index.html">Diego Sime, MA</a>
+  <nav class="cabecera__menu" aria-label="Principal">
+    <a href="../index.html#proyectos">Proyectos</a>
+    <a href="../index.html#participacion">Participación</a>
+    <a href="https://www.linkedin.com/in/diego-sime-rendon/" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://github.com/diegosimemirror" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+</header>
+
+<main>
+
+<!-- PROCESO 2: Título, gráfico y ficha. El clic en el gráfico lleva a la herramienta. -->
+<div class="encabezado-proyecto">
+  <p class="tema">Seguridad social · Análisis de normas · Herramienta web</p>
+  <h1 class="titulo-pagina">¿Cuánto se le debe a EsSalud? Aportes impagos y atención médica, por escenarios</h1>
+</div>
+
+<div class="proyecto proyecto--detalle">
+  <a class="figura" href="../demos/deuda-essalud/index.html" target="_blank" rel="noopener" title="Abrir la herramienta">
+    <img src="../imagenes/proyectos/deuda-essalud.png" width="1120" height="588" alt="Captura de la herramienta en el escenario del quinto mes: cuatro de los seis meses recientes figuran impagos en rojo. El empleador pagó los aportes después: la deuda tributaria queda en S/ 0, pero la no tributaria sigue en S/ 5,000.">
+  </a>
+  <div class="ficha">
+    <div>
+      <p class="etiqueta">Pregunta</p>
+      <p class="pregunta">Si un empleador deja de pagar los aportes y su trabajador se enferma, ¿debe solo los aportes o también la atención? Y si después se pone al día, ¿queda algo pendiente?</p>
+    </div>
+    <div>
+      <p class="etiqueta">Resultado</p>
+      <p class="resultado">Depende de cómo estaban los pagos el mes de la atención. Con aportes de S/&nbsp;100 y una atención de S/&nbsp;5,000, si se enferma en el tercer mes impago y antes estaba al día, el empleador debe solo S/&nbsp;300. En el quinto mes debe S/&nbsp;500 y además los S/&nbsp;5,000, que siguen pendientes aunque pague los aportes. Esto último es una deducción de las normas, no un texto expreso.</p>
+      <p class="enlaces">
+        <a href="../demos/deuda-essalud/index.html" target="_blank" rel="noopener">Abrir la herramienta</a>
+        <a href="https://github.com/diegosimemirror/diegosimemirror.github.io/blob/master/demos/deuda-essalud/index.html" target="_blank" rel="noopener">Código</a>
+      </p>
+    </div>
+  </div>
+</div>
+
+<!-- PROCESO 3: Detalle. Cada sección usa la rejilla de dos columnas: título a la izquierda y texto a la derecha. -->
+<section class="seccion dos-columnas">
+  <h2>Qué hice</h2>
+  <div class="prosa">
+    <p>Una herramienta web que separa dos deudas que suelen confundirse: los aportes mensuales, que cobra la SUNAT, y el reembolso de la atención médica, que cobra EsSalud.</p>
+    <ul>
+      <li>Seis escenarios listos. También se puede marcar qué meses no se pagaron, cuándo se enfermó el trabajador y si el empleador se puso al día.</li>
+      <li>El resultado muestra cuánto se debe de cada deuda y qué requisito se cumple o falla.</li>
+      <li>Una tabla une cada interpretación con el extracto de la norma y su enlace, e indica si es norma, deducción o pregunta abierta.</li>
+      <li>Seis preguntas que la norma no responde con claridad quedan planteadas como preguntas.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="seccion dos-columnas">
+  <h2>Cómo se hizo</h2>
+  <div class="prosa">
+    <p>La regla sale del artículo 10 de la Ley N° 26790, en su texto de noviembre de 2025, y del artículo 36 de su reglamento. Se probó con nueve casos. Una revisión automática comprobó que cada extracto citado coincide con el texto de su fuente.</p>
+  </div>
+</section>
+
+<section class="seccion dos-columnas">
+  <h2>Limitaciones</h2>
+  <div class="prosa">
+    <ul>
+      <li>Es una elaboración personal. No es un documento oficial de EsSalud ni una opinión legal.</li>
+      <li>La fecha de corte es el 29 de diciembre de 2026. No se encontró la versión final del reglamento adecuado a la Ley N° 32503.</li>
+      <li>Se refiere a trabajadores del régimen general. No aplica a construcción civil, gestantes, pensionistas ni seguros potestativos.</li>
+      <li>Los montos son un ejemplo y no incluyen intereses.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="seccion dos-columnas">
+  <h2>Fuentes</h2>
+  <div class="prosa">
+    <p>Ley N° 26790 y su reglamento, Ley N° 27056, Código Tributario, Código Civil y una nota de prensa de EsSalud. Los enlaces están en la <a href="../demos/deuda-essalud/index.html#sustento" target="_blank" rel="noopener">tabla de sustento de la herramienta</a>.</p>
+  </div>
+</section>
+
+<!-- PROCESO 4: Paso al proyecto siguiente. -->
+<nav class="siguiente" aria-label="Proyecto siguiente">
+  <p class="etiqueta">Siguiente proyecto</p>
+  <a href="conway-evolucion.html">Conway y la evolución: ¿la digitalización solo reproduce la estructura del Estado?</a>
+</nav>
+
+</main>
+
+<footer class="pie">Hecho con HTML y CSS, publicado en GitHub Pages.</footer>
+
+</div>
+</body>
+</html>
